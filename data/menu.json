@@ -22,8 +22,8 @@
         },
         {
           "id": "fry-papad",
-          "name": "फ्राई पापड",
-          "nameEn": "Fry Papad",
+          "name": "फ्राईड पापड",
+          "nameEn": "Fried Papad",
           "description": "",
           "price": 40,
           "image": "assets/menu/fry-papad.jpg",
@@ -63,22 +63,36 @@
           "displayOrder": 4
         },
         {
-          "id": "onion-salad",
-          "name": "ओनियन स्लाद",
-          "nameEn": "Onion Salad",
+          "id": "plain-khichiya",
+          "name": "प्लेन खीचिया",
+          "nameEn": "Plain Khichiya",
           "description": "",
-          "price": 30,
-          "image": "assets/menu/onion-salad.jpg",
+          "price": 50,
+          "image": "assets/menu/plain-khichiya.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 7
+          "displayOrder": 5
+        },
+        {
+          "id": "masala-khichiya",
+          "name": "मसाला खीचिया",
+          "nameEn": "Masala Khichiya",
+          "description": "",
+          "price": 70,
+          "image": "assets/menu/masala-khichiya.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 6
         },
         {
           "id": "green-salad",
-          "name": "ग्रीन स्लाद",
+          "name": "ग्रीन सलाद",
           "nameEn": "Green Salad",
           "description": "",
           "price": 50,
@@ -88,7 +102,35 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
+          "displayOrder": 7
+        },
+        {
+          "id": "onion-salad",
+          "name": "ओनियन सलाद",
+          "nameEn": "Onion Salad",
+          "description": "",
+          "price": 30,
+          "image": "assets/menu/onion-salad.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
           "displayOrder": 8
+        },
+        {
+          "id": "onion-lemon-plate",
+          "name": "प्याज निम्बू प्लेट",
+          "nameEn": "Onion Lemon Plate",
+          "description": "",
+          "price": 20,
+          "image": "assets/menu/onion-lemon-plate.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 9
         }
       ]
     },
@@ -99,32 +141,18 @@
       "displayOrder": 2,
       "items": [
         {
-          "id": "special-haldi-seasonal",
-          "name": "स्पे. हल्दी (सीजनल)",
-          "nameEn": "Special Haldi (Seasonal)",
+          "id": "special-haldi",
+          "name": "स्पे- हल्दी (सीजनल)",
+          "nameEn": "Special Haldi",
           "description": "",
           "price": 250,
-          "image": "assets/menu/Vibrant Pea Curry in Ornate Serving Bowl.jpg",
+          "image": "assets/menu/special-haldi.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 2
-        },
-        {
-          "id": "ker-sangri-marwadi",
-          "name": "कैर सांगरी मारवाडी",
-          "nameEn": "Ker Sangri Marwadi",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/ker-sangri-marwadi.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 3
+          "displayOrder": 1
         },
         {
           "id": "gatta-curry",
@@ -138,25 +166,25 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 4
+          "displayOrder": 2
         },
         {
-          "id": "kaju-kairi",
-          "name": "काजु कैरी",
-          "nameEn": "Kaju Kairi",
+          "id": "gatta-masala",
+          "name": "गट्टा मसाला",
+          "nameEn": "Gatta Masala",
           "description": "",
-          "price": 180,
-          "image": "assets/menu/kaju-kairi.jpg",
+          "price": 150,
+          "image": "assets/menu/gatta-masala.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 5
+          "displayOrder": 3
         },
         {
           "id": "kadhi-fry",
-          "name": "कडी फ्राई",
+          "name": "कडी फ्राय",
           "nameEn": "Kadhi Fry",
           "description": "",
           "price": 120,
@@ -166,7 +194,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 6
+          "displayOrder": 4
         },
         {
           "id": "kadhi-tadka",
@@ -180,26 +208,26 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 7
+          "displayOrder": 5
         },
         {
-          "id": "lahsun-chutney",
-          "name": "लहसुन चटनी",
-          "nameEn": "Lahsun Chutney",
+          "id": "lahsun-chatani",
+          "name": "लहसुन चटणी",
+          "nameEn": "Lahsun Chatani",
           "description": "",
           "price": 150,
-          "image": "assets/menu/lahsun-chutney.jpg",
+          "image": "assets/menu/lahsun-chatani.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 8
+          "displayOrder": 6
         },
         {
           "id": "tomato-chutney",
-          "name": "टमाटर चटनी",
-          "nameEn": "Tomato Chutney",
+          "name": "टमाटर चटणी",
+          "nameEn": "Tamatar Chatani",
           "description": "",
           "price": 120,
           "image": "assets/menu/tomato-chutney.jpg",
@@ -208,7 +236,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 9
+          "displayOrder": 7
         }
       ]
     },
@@ -219,283 +247,9 @@
       "displayOrder": 3,
       "items": [
         {
-          "id": "ramdev-rajasthani-sp",
-          "name": "रामदेव राजस्थानी स्पेशल डिश",
-          "nameEn": "Ramdev Rajasthani Special Dish",
-          "description": "",
-          "price": 249,
-          "image": "assets/menu/Ramdev_Rajasthani Sp_1.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 1
-        },
-        {
-          "id": "kaju-masala",
-          "name": "काजू मसाला",
-          "nameEn": "Kaju Masala",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/kaju-masala.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 2
-        },
-        {
-          "id": "kaju-curry",
-          "name": "काजू करी",
-          "nameEn": "Kaju Curry",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/kaju-curry.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 3
-        },
-        {
-          "id": "kaju-paneer-masala",
-          "name": "काजू पनीर मसाला",
-          "nameEn": "Kaju Paneer Masala",
-          "description": "",
-          "price": 220,
-          "image": "assets/menu/kaju-paneer-masala.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 4
-        },
-        {
-          "id": "paneer-tikka-masala",
-          "name": "पनीर टिक्का मसाला",
-          "nameEn": "Paneer Tikka Masala",
-          "description": "",
-          "price": 190,
-          "image": "assets/menu/paneer-tikka-masala.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 5
-        },
-        {
-          "id": "paneer-butter-masala",
-          "name": "पनीर बटर मसाला",
-          "nameEn": "Paneer Butter Masala",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/paneer-butter-masala.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 6
-        },
-        {
-          "id": "shahi-paneer",
-          "name": "शाही पनीर",
-          "nameEn": "Shahi Paneer",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/shahi-paneer.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 7
-        },
-        {
-          "id": "paneer-masala",
-          "name": "पनीर मसाला",
-          "nameEn": "Paneer Masala",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/paneer-masala.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 8
-        },
-        {
-          "id": "handi-paneer",
-          "name": "हांडी पनीर",
-          "nameEn": "Handi Paneer",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/handi-paneer.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 9
-        },
-        {
-          "id": "kadhai-paneer",
-          "name": "कडाई पनीर",
-          "nameEn": "Kadhai Paneer",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/kadhai-paneer.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 10
-        },
-        {
-          "id": "paneer-pasanda",
-          "name": "पनीर पसन्दा",
-          "nameEn": "Paneer Pasanda",
-          "description": "",
-          "price": 240,
-          "image": "assets/menu/paneer-pasanda.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 11
-        },
-        {
-          "id": "paneer-tikka-lababdar",
-          "name": "पनीर टिक्का लवाबदार",
-          "nameEn": "Paneer Tikka Lababdar",
-          "description": "",
-          "price": 220,
-          "image": "assets/menu/paneer-tikka-lababdar.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 12
-        },
-        {
-          "id": "palak-paneer",
-          "name": "पालक पनीर",
-          "nameEn": "Palak Paneer",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/palak-paneer.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 13
-        },
-        {
-          "id": "matar-paneer",
-          "name": "मटर पनीर",
-          "nameEn": "Matar Paneer",
-          "description": "",
-          "price": 180,
-          "image": "assets/menu/matar-paneer.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 14
-        },
-        {
-          "id": "paneer-bhurji",
-          "name": "पनीर भूर्जी",
-          "nameEn": "Paneer Bhurji",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/paneer-bhurji.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 15
-        },
-        {
-          "id": "paneer-chatpata",
-          "name": "पनीर चटपटा",
-          "nameEn": "Paneer Chatpata",
-          "description": "",
-          "price": 190,
-          "image": "assets/menu/paneer-chatpata.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 16
-        },
-        {
-          "id": "malai-kofta",
-          "name": "मलाई कोफ्ता",
-          "nameEn": "Malai Kofta",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/malai-kofta.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 17
-        },
-        {
-          "id": "paneer-lahsuniya",
-          "name": "पनीर लहसुनीया",
-          "nameEn": "Paneer Lahsuniya",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/paneer-lahsuniya.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 18
-        },
-        {
-          "id": "paneer-kofta",
-          "name": "पनीर कोफ्ता",
-          "nameEn": "Paneer Kofta",
-          "description": "",
-          "price": 200,
-          "image": "assets/menu/paneer-kofta-2.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 19
-        }
-      ]
-    },
-    {
-      "id": "sabji",
-      "name": "सब्जी",
-      "description": "Veg Sabji",
-      "displayOrder": 4,
-      "items": [
-        {
           "id": "aloo-palak",
           "name": "आलु पालक",
-          "nameEn": "Aloo Palak",
+          "nameEn": "Aalu Palak",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-palak.jpg",
@@ -508,8 +262,8 @@
         },
         {
           "id": "aloo-gobhi",
-          "name": "आलु गोभी",
-          "nameEn": "Aloo Gobhi",
+          "name": "आलु गोबी",
+          "nameEn": "Aalu Gobi",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-gobhi.jpg",
@@ -523,7 +277,7 @@
         {
           "id": "aloo-pyaz",
           "name": "आलु प्याज",
-          "nameEn": "Aloo Pyaz",
+          "nameEn": "Aalu Pyaj",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-pyaz.jpg",
@@ -535,12 +289,12 @@
           "displayOrder": 3
         },
         {
-          "id": "jeera-aloo",
-          "name": "जीरा आलू",
-          "nameEn": "Jeera Aloo",
+          "id": "jeera-aalu",
+          "name": "जीरा आलु",
+          "nameEn": "Jeera Aalu",
           "description": "",
           "price": 140,
-          "image": "assets/menu/jeera-aloo.jpg",
+          "image": "assets/menu/jeera-aalu.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -550,8 +304,8 @@
         },
         {
           "id": "aloo-matar",
-          "name": "आलू मटर",
-          "nameEn": "Aloo Matar",
+          "name": "आलु मटर",
+          "nameEn": "Aalu Mutter",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-matar.jpg",
@@ -564,8 +318,8 @@
         },
         {
           "id": "aloo-tamatar",
-          "name": "आलू टमाटर",
-          "nameEn": "Aloo Tamatar",
+          "name": "आलु टमाटर",
+          "nameEn": "Aalu Tamatar",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-tamatar.jpg",
@@ -578,8 +332,8 @@
         },
         {
           "id": "aloo-chana",
-          "name": "आलू चना",
-          "nameEn": "Aloo Chana",
+          "name": "आलु चना",
+          "nameEn": "Aalu Chana",
           "description": "",
           "price": 140,
           "image": "assets/menu/aloo-chana.jpg",
@@ -592,7 +346,7 @@
         },
         {
           "id": "bhindi-fry",
-          "name": "भिण्डी फ्राय",
+          "name": "भिंडी फ्राय",
           "nameEn": "Bhindi Fry",
           "description": "",
           "price": 140,
@@ -606,8 +360,8 @@
         },
         {
           "id": "bhindi-masala",
-          "name": "भिण्डी मसाला",
-          "nameEn": "Bhindi Masala",
+          "name": "भिंडी मसाला",
+          "nameEn": "Bhindi Masal",
           "description": "",
           "price": 150,
           "image": "assets/menu/bhindi-masala.jpg",
@@ -648,7 +402,7 @@
         },
         {
           "id": "veg-handi",
-          "name": "व्हेज हांडी",
+          "name": "वेज हांडी",
           "nameEn": "Veg Handi",
           "description": "",
           "price": 180,
@@ -662,8 +416,8 @@
         },
         {
           "id": "veg-kadhai",
-          "name": "व्हेज कडाई",
-          "nameEn": "Veg Kadhai",
+          "name": "वेज कडाई",
+          "nameEn": "Veg Kadai",
           "description": "",
           "price": 180,
           "image": "assets/menu/veg-kadhai.jpg",
@@ -677,7 +431,7 @@
         {
           "id": "veg-jaipuri",
           "name": "वेज जयपुरी",
-          "nameEn": "Veg Jaipuri",
+          "nameEn": "Veg Jayapuri",
           "description": "",
           "price": 190,
           "image": "assets/menu/veg-jaipuri.jpg",
@@ -691,7 +445,7 @@
         {
           "id": "shimla-masala",
           "name": "शिमला मसाला",
-          "nameEn": "Shimla Masala",
+          "nameEn": "Shimala Masala",
           "description": "",
           "price": 140,
           "image": "assets/menu/shimla-masala.jpg",
@@ -732,8 +486,8 @@
         },
         {
           "id": "sev-doodh-bhaji",
-          "name": "सेव दुध भाजी",
-          "nameEn": "Sev Doodh Bhaji",
+          "name": "शेव दूध भाजी",
+          "nameEn": "Shev Doodh Bhaji",
           "description": "",
           "price": 120,
           "image": "assets/menu/Sev_Doodh Bhaji_1.jpg",
@@ -745,12 +499,12 @@
           "displayOrder": 18
         },
         {
-          "id": "sev-tamatar",
-          "name": "सेव टमाटर",
-          "nameEn": "Sev Tamatar",
+          "id": "sev-masala-bhaji",
+          "name": "शेव मसाला",
+          "nameEn": "Shev Masala",
           "description": "",
           "price": 120,
-          "image": "assets/menu/sev-tamatar.jpg",
+          "image": "assets/menu/sev-masala-bhaji.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -759,12 +513,12 @@
           "displayOrder": 19
         },
         {
-          "id": "sev-masala-bhaji",
-          "name": "सेव मसाला भाजी",
-          "nameEn": "Sev Masala Bhaji",
+          "id": "sev-tamatar",
+          "name": "शेव टमाटर",
+          "nameEn": "Shev Tamatar",
           "description": "",
           "price": 120,
-          "image": "assets/menu/sev-masala-bhaji.jpg",
+          "image": "assets/menu/sev-tamatar.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -774,8 +528,8 @@
         },
         {
           "id": "aakha-masoor",
-          "name": "आखा मसुर",
-          "nameEn": "Aakha Masoor",
+          "name": "अख्खा मसूर",
+          "nameEn": "Akkha Masur",
           "description": "",
           "price": 140,
           "image": "assets/menu/aakha-masoor.jpg",
@@ -789,7 +543,7 @@
         {
           "id": "papad-pyaz",
           "name": "पापड प्याज",
-          "nameEn": "Papad Pyaz",
+          "nameEn": "Papd Pyaj",
           "description": "",
           "price": 140,
           "image": "assets/menu/papad-pyaz-sabji.jpg",
@@ -827,6 +581,364 @@
           "isNew": false,
           "spiceLevel": 0,
           "displayOrder": 24
+        },
+        {
+          "id": "ramdev-rajasthani-sp",
+          "name": "रामदेव राजस्थानी स्पेशल डिश",
+          "nameEn": "Ramdev Rajasthani Spl. Dish",
+          "description": "",
+          "price": 249,
+          "image": "assets/menu/Ramdev_Rajasthani Sp_1.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 25
+        },
+        {
+          "id": "kaju-masala",
+          "name": "काजू मसाला",
+          "nameEn": "Kaju Masala",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/kaju-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 26
+        },
+        {
+          "id": "kaju-curry",
+          "name": "काजू करी",
+          "nameEn": "Kaju Curry",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/kaju-curry.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 27
+        },
+        {
+          "id": "kaju-paneer-masala",
+          "name": "काजू पनीर मसाला",
+          "nameEn": "Kaju Paneer Masala",
+          "description": "",
+          "price": 220,
+          "image": "assets/menu/kaju-paneer-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 28
+        },
+        {
+          "id": "paneer-tikka-masala",
+          "name": "पनीर टिक्का मसाला",
+          "nameEn": "Paneer Tikka Masala",
+          "description": "",
+          "price": 190,
+          "image": "assets/menu/paneer-tikka-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 29
+        },
+        {
+          "id": "paneer-butter-masala",
+          "name": "पनीर बटर मसाला",
+          "nameEn": "Paneer Butter Masala",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/paneer-butter-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 30
+        },
+        {
+          "id": "shahi-paneer",
+          "name": "शाही पनीर",
+          "nameEn": "Shahi Paneer",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/shahi-paneer.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 31
+        },
+        {
+          "id": "paneer-masala",
+          "name": "पनीर मसाला",
+          "nameEn": "Paneer Masala",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/paneer-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 32
+        },
+        {
+          "id": "paneer-handi",
+          "name": "पनीर हांडी",
+          "nameEn": "Paneer Handi",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/paneer-handi.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 33
+        },
+        {
+          "id": "paneer-kadai",
+          "name": "पनीर कडाई",
+          "nameEn": "Paneer Kadai",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/paneer-kadai.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 34
+        },
+        {
+          "id": "paneer-pasanda",
+          "name": "पनीर पसंद",
+          "nameEn": "Paneer Pasand",
+          "description": "",
+          "price": 240,
+          "image": "assets/menu/paneer-pasanda.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 35
+        },
+        {
+          "id": "paneer-tikka-lababdar",
+          "name": "पनीर टिक्का लबाबदार",
+          "nameEn": "Paneer Tikka Lababdar",
+          "description": "",
+          "price": 220,
+          "image": "assets/menu/paneer-tikka-lababdar.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 36
+        },
+        {
+          "id": "palak-paneer",
+          "name": "पालक पनीर",
+          "nameEn": "Palak Paneer",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/palak-paneer.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 37
+        },
+        {
+          "id": "mutter-paneer",
+          "name": "मटर पनीर",
+          "nameEn": "Mutter Paneer",
+          "description": "",
+          "price": 180,
+          "image": "assets/menu/mutter-paneer.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 38
+        },
+        {
+          "id": "paneer-bhurji",
+          "name": "पनीर भुर्जी",
+          "nameEn": "Paneer Burji",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/paneer-bhurji.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 39
+        },
+        {
+          "id": "paneer-chatapata",
+          "name": "पनीर चटपटा",
+          "nameEn": "Paneer Chatapata",
+          "description": "",
+          "price": 190,
+          "image": "assets/menu/paneer-chatapata.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 40
+        },
+        {
+          "id": "malai-kofta",
+          "name": "मलाई कोफ्ता",
+          "nameEn": "Malai Kofta",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/malai-kofta.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 41
+        },
+        {
+          "id": "paneer-lahasuniya",
+          "name": "पनीर लहसुनिया",
+          "nameEn": "Paneer Lahasuniya",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/paneer-lahasuniya.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 42
+        },
+        {
+          "id": "paneer-kofta",
+          "name": "पनीर कोफ्ता",
+          "nameEn": "Paneer Kofta",
+          "description": "",
+          "price": 200,
+          "image": "assets/menu/paneer-kofta-2.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 43
+        }
+      ]
+    },
+    {
+      "id": "sabji",
+      "name": "सब्जी",
+      "description": "Veg Sabji",
+      "displayOrder": 4,
+      "items": [
+        {
+          "id": "malai-pyaj",
+          "name": "मलाई प्याज",
+          "nameEn": "Malai Pyaj",
+          "description": "",
+          "price": 150,
+          "image": "assets/menu/malai-pyaj.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 1
+        },
+        {
+          "id": "plain-palak",
+          "name": "प्लेन पालक",
+          "nameEn": "Plain Palak",
+          "description": "",
+          "price": 120,
+          "image": "assets/menu/plain-palak.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 2
+        },
+        {
+          "id": "palak-masala",
+          "name": "पालक मसाला",
+          "nameEn": "Palak Masala",
+          "description": "",
+          "price": 140,
+          "image": "assets/menu/palak-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 3
+        },
+        {
+          "id": "gobi-matar",
+          "name": "गोबी मटर",
+          "nameEn": "Gobi Matar",
+          "description": "",
+          "price": 140,
+          "image": "assets/menu/gobi-matar.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 4
+        },
+        {
+          "id": "matar-masala",
+          "name": "मटर मसाला",
+          "nameEn": "Matar Masala",
+          "description": "",
+          "price": 140,
+          "image": "assets/menu/matar-masala.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 5
+        },
+        {
+          "id": "matar-tamatar",
+          "name": "मटर टमाटर",
+          "nameEn": "Matar Tamatar",
+          "description": "",
+          "price": 140,
+          "image": "assets/menu/matar-tamatar.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 6
         }
       ]
     },
@@ -836,6 +948,20 @@
       "description": "Dal",
       "displayOrder": 5,
       "items": [
+        {
+          "id": "plain-dal",
+          "name": "प्लेन दाल",
+          "nameEn": "Plain Dal",
+          "description": "",
+          "price": 100,
+          "image": "assets/menu/plain-dal.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 1
+        },
         {
           "id": "dal-fry",
           "name": "दाल फ्राई",
@@ -848,7 +974,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 1
+          "displayOrder": 2
         },
         {
           "id": "dal-tadka",
@@ -862,7 +988,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 2
+          "displayOrder": 3
         },
         {
           "id": "dal-palak",
@@ -876,21 +1002,21 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 3
+          "displayOrder": 4
         },
         {
-          "id": "dal-kolhapuri",
-          "name": "दाल कोल्हापुरी तड़का",
+          "id": "dal-kolhapuri-tadka",
+          "name": "दाल कोल्हापुरी तडका",
           "nameEn": "Dal Kolhapuri Tadka",
           "description": "",
           "price": 130,
-          "image": "assets/menu/dal-kolhapuri.jpg",
+          "image": "assets/menu/dal-kolhapuri-tadka.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 4
+          "displayOrder": 5
         }
       ]
     },
@@ -902,8 +1028,8 @@
       "items": [
         {
           "id": "veg-raita",
-          "name": "व्हेज रायता",
-          "nameEn": "Veg Raita",
+          "name": "वेज रायता",
+          "nameEn": "Veg Rayata",
           "description": "",
           "price": 120,
           "image": "assets/menu/veg-raita.jpg",
@@ -917,7 +1043,7 @@
         {
           "id": "masala-raita",
           "name": "मसाला रायता",
-          "nameEn": "Masala Raita",
+          "nameEn": "Masal Rayata",
           "description": "",
           "price": 120,
           "image": "assets/menu/masala-raita.jpg",
@@ -927,6 +1053,20 @@
           "isNew": false,
           "spiceLevel": 0,
           "displayOrder": 2
+        },
+        {
+          "id": "bundi-rayata",
+          "name": "बूंदी रायता",
+          "nameEn": "Bundi Rayata",
+          "description": "",
+          "price": 140,
+          "image": "assets/menu/bundi-rayata.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 3
         },
         {
           "id": "plain-dahi",
@@ -940,12 +1080,12 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 3
+          "displayOrder": 4
         },
         {
           "id": "masala-chaas",
-          "name": "मसाला छाछ",
-          "nameEn": "Masala Chaas",
+          "name": "मसाला छास",
+          "nameEn": "Masala Chas",
           "description": "",
           "price": 25,
           "image": "assets/menu/masala-chaas.jpg",
@@ -954,7 +1094,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 4
+          "displayOrder": 5
         },
         {
           "id": "sweet-lassi",
@@ -968,7 +1108,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 5
+          "displayOrder": 6
         }
       ]
     },
@@ -984,23 +1124,23 @@
           "nameEn": "Plain Rice",
           "description": "",
           "price": null,
-          "variations": [
-            {
-              "name": "Half",
-              "price": 50
-            },
-            {
-              "name": "Full",
-              "price": 80
-            }
-          ],
           "image": "assets/menu/steam-rice.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 1
+          "displayOrder": 1,
+          "variations": [
+            {
+              "name": "Full",
+              "price": 80
+            },
+            {
+              "name": "Half",
+              "price": 50
+            }
+          ]
         },
         {
           "id": "jeera-rice",
@@ -1008,23 +1148,23 @@
           "nameEn": "Jeera Rice",
           "description": "",
           "price": null,
-          "variations": [
-            {
-              "name": "Half",
-              "price": 60
-            },
-            {
-              "name": "Full",
-              "price": 100
-            }
-          ],
           "image": "assets/menu/jeera-rice.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 2
+          "displayOrder": 2,
+          "variations": [
+            {
+              "name": "Full",
+              "price": 100
+            },
+            {
+              "name": "Half",
+              "price": 60
+            }
+          ]
         },
         {
           "id": "masala-rice",
@@ -1032,57 +1172,55 @@
           "nameEn": "Masala Rice",
           "description": "",
           "price": null,
-          "variations": [
-            {
-              "name": "Half",
-              "price": 70
-            },
-            {
-              "name": "Full",
-              "price": 120
-            }
-          ],
           "image": "assets/menu/masala-rice.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 3
-        },
-        {
-          "id": "veg-pulao",
-          "name": "व्हेज पुलावा",
-          "nameEn": "Veg Pulao",
-          "description": "",
-          "price": null,
+          "displayOrder": 3,
           "variations": [
             {
               "name": "Full",
               "price": 120
+            },
+            {
+              "name": "Half",
+              "price": 70
             }
-          ],
-          "image": "assets/menu/veg-pulao.jpg",
+          ]
+        },
+        {
+          "id": "ghee-rice",
+          "name": "घी राईस",
+          "nameEn": "Ghee Rice",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/ghee-rice.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 4
-        },
-        {
-          "id": "matar-pulao",
-          "name": "मटर पुलावा",
-          "nameEn": "Matar Pulao",
-          "description": "",
-          "price": null,
+          "displayOrder": 4,
           "variations": [
             {
               "name": "Full",
-              "price": 120
+              "price": 130
+            },
+            {
+              "name": "Half",
+              "price": 80
             }
-          ],
-          "image": "assets/menu/matar-pulao.jpg",
+          ]
+        },
+        {
+          "id": "veg-pulav",
+          "name": "वेज पुलाव",
+          "nameEn": "Veg Pulav",
+          "description": "",
+          "price": 120,
+          "image": "assets/menu/veg-pulav.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1091,18 +1229,12 @@
           "displayOrder": 5
         },
         {
-          "id": "veg-biryani",
-          "name": "व्हेज बिर्याणी",
-          "nameEn": "Veg Biryani",
+          "id": "mutter-pulav",
+          "name": "मटर पुलाव",
+          "nameEn": "Mutter Pulav",
           "description": "",
-          "price": null,
-          "variations": [
-            {
-              "name": "Full",
-              "price": 150
-            }
-          ],
-          "image": "assets/menu/veg-biryani.jpg",
+          "price": 120,
+          "image": "assets/menu/mutter-pulav.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1111,18 +1243,12 @@
           "displayOrder": 6
         },
         {
-          "id": "veg-hyderabadi-biryani",
-          "name": "व्हेज हैद्राबादी बिर्याणी",
-          "nameEn": "Veg Hyderabadi Biryani",
+          "id": "veg-biryani",
+          "name": "वेज बिर्याणी",
+          "nameEn": "Veg Biryani",
           "description": "",
-          "price": null,
-          "variations": [
-            {
-              "name": "Full",
-              "price": 140
-            }
-          ],
-          "image": "assets/menu/veg-hyderabadi-biryani.jpg",
+          "price": 150,
+          "image": "assets/menu/veg-biryani.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1131,18 +1257,12 @@
           "displayOrder": 7
         },
         {
-          "id": "dal-khichdi",
-          "name": "दाल खिचड़ी",
+          "id": "dal-khichadi",
+          "name": "दाल खिचडी",
           "nameEn": "Dal Khichadi",
           "description": "",
-          "price": null,
-          "variations": [
-            {
-              "name": "Full",
-              "price": 120
-            }
-          ],
-          "image": "assets/menu/dal-khichdi.jpg",
+          "price": 120,
+          "image": "assets/menu/dal-khichadi.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1151,18 +1271,12 @@
           "displayOrder": 8
         },
         {
-          "id": "special-marwadi-pulao",
-          "name": "स्पे. मारवाडी पुलाव",
-          "nameEn": "Sp. Marwadi Pulao",
+          "id": "ghee-dal-khichadi",
+          "name": "घी दाल खिचडी",
+          "nameEn": "Ghee Dal Khichadi",
           "description": "",
-          "price": null,
-          "variations": [
-            {
-              "name": "Full",
-              "price": 120
-            }
-          ],
-          "image": "assets/menu/special-marwadi-pulao.jpg",
+          "price": 140,
+          "image": "assets/menu/ghee-dal-khichadi.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1180,7 +1294,7 @@
       "items": [
         {
           "id": "tandoori-plain-roti",
-          "name": "तन्दुरी प्लेन रोटी",
+          "name": "तंदूरी प्लेन रोटी",
           "nameEn": "Tandoori Plain Roti",
           "description": "",
           "price": 20,
@@ -1194,7 +1308,7 @@
         },
         {
           "id": "tandoori-butter-roti",
-          "name": "तन्दुरी बटर रोटी",
+          "name": "तंदूरी बटर रोटी",
           "nameEn": "Tandoori Butter Roti",
           "description": "",
           "price": 25,
@@ -1207,12 +1321,12 @@
           "displayOrder": 2
         },
         {
-          "id": "tawa-roti-plain",
-          "name": "प्लेन घेऊ तवा रोटी",
-          "nameEn": "Plain Ghevu Tawa Roti",
+          "id": "naan-plain",
+          "name": "नान प्लेन",
+          "nameEn": "Naan Plain",
           "description": "",
-          "price": 15,
-          "image": "assets/menu/tawa-roti-plain.jpg",
+          "price": 50,
+          "image": "assets/menu/naan-plain.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1221,12 +1335,12 @@
           "displayOrder": 3
         },
         {
-          "id": "tawa-roti-butter",
-          "name": "बटर घेऊ तवा रोटी",
-          "nameEn": "Butter Ghevu Tawa Roti",
+          "id": "naan-butter",
+          "name": "नान बटर",
+          "nameEn": "Naan Butter",
           "description": "",
-          "price": 18,
-          "image": "assets/menu/tawa-roti-butter.jpg",
+          "price": 60,
+          "image": "assets/menu/naan-butter.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1235,12 +1349,12 @@
           "displayOrder": 4
         },
         {
-          "id": "plain-naan",
-          "name": "प्लेन नॉन",
-          "nameEn": "Plain Naan",
+          "id": "garlic-naan",
+          "name": "गार्लिक नान",
+          "nameEn": "Garlic Naan",
           "description": "",
-          "price": 50,
-          "image": "assets/menu/plain-naan.jpg",
+          "price": 70,
+          "image": "assets/menu/garlic-naan.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1249,12 +1363,12 @@
           "displayOrder": 5
         },
         {
-          "id": "butter-naan",
-          "name": "बटर नॉन",
-          "nameEn": "Butter Naan",
+          "id": "kulcha",
+          "name": "प्लेन कुलचा",
+          "nameEn": "Plain Kulcha",
           "description": "",
-          "price": 60,
-          "image": "assets/menu/butter-naan.jpg",
+          "price": 70,
+          "image": "assets/menu/kulcha.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1263,12 +1377,12 @@
           "displayOrder": 6
         },
         {
-          "id": "aloo-paratha",
-          "name": "आलू पराठा",
-          "nameEn": "Aloo Paratha",
+          "id": "butter-kulcha",
+          "name": "बटर कुलचा",
+          "nameEn": "Butter Kulcha",
           "description": "",
           "price": 80,
-          "image": "assets/menu/aloo-paratha.jpg",
+          "image": "assets/menu/butter-kulcha.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
@@ -1277,18 +1391,144 @@
           "displayOrder": 7
         },
         {
-          "id": "paneer-paratha",
-          "name": "पनीर पराठा",
-          "nameEn": "Paneer Paratha",
+          "id": "lachha-paratha",
+          "name": "प्लेन लच्छा पराठा",
+          "nameEn": "Plain Lacha Paratha",
           "description": "",
-          "price": 100,
-          "image": "assets/menu/paneer-paratha.jpg",
+          "price": 80,
+          "image": "assets/menu/lachha-paratha.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
           "displayOrder": 8
+        },
+        {
+          "id": "butter-lacha-paratha",
+          "name": "बटर लच्छा पराठा",
+          "nameEn": "Butter Lacha Paratha",
+          "description": "",
+          "price": 90,
+          "image": "assets/menu/butter-lacha-paratha.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 9
+        },
+        {
+          "id": "plain-ghevu-tawa-roti",
+          "name": "प्लेन गेहूं तवा रोटी",
+          "nameEn": "Plain Ghevu Tawa Roti",
+          "description": "",
+          "price": 15,
+          "image": "assets/menu/plain-ghevu-tawa-roti.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 10
+        },
+        {
+          "id": "butter-ghevu-tawa-roti",
+          "name": "बटर गेहूं तवा रोटी",
+          "nameEn": "Butter Ghevu Tawa Roti",
+          "description": "",
+          "price": 18,
+          "image": "assets/menu/butter-ghevu-tawa-roti.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 11
+        },
+        {
+          "id": "plain-bajara-roti",
+          "name": "प्लेन बाजरा रोटी",
+          "nameEn": "Plain Bajara Roti",
+          "description": "",
+          "price": 25,
+          "image": "assets/menu/plain-bajara-roti.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 12
+        },
+        {
+          "id": "butter-bajara-roti",
+          "name": "बटर बाजरा रोटी",
+          "nameEn": "Butter Bajara Roti",
+          "description": "",
+          "price": 30,
+          "image": "assets/menu/butter-bajara-roti.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 13
+        },
+        {
+          "id": "plain-tukkad",
+          "name": "प्लेन टुक्कड",
+          "nameEn": "Plain Tukkad",
+          "description": "",
+          "price": 50,
+          "image": "assets/menu/plain-tukkad.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 14
+        },
+        {
+          "id": "butter-tukkad",
+          "name": "बटर टुक्कड",
+          "nameEn": "Butter Tukkad",
+          "description": "",
+          "price": 60,
+          "image": "assets/menu/butter-tukkad.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 15
+        },
+        {
+          "id": "butter-khoba-roti",
+          "name": "बटर खोबा रोटी",
+          "nameEn": "Butter Khoba Roti",
+          "description": "",
+          "price": 80,
+          "image": "assets/menu/butter-khoba-roti.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 16
+        },
+        {
+          "id": "alu-paratha",
+          "name": "आलू पराठा",
+          "nameEn": "Alu Paratha",
+          "description": "",
+          "price": 80,
+          "image": "assets/menu/alu-paratha.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 17
         },
         {
           "id": "methi-paratha",
@@ -1302,63 +1542,35 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 9
+          "displayOrder": 18
         },
         {
-          "id": "bajri-sogra",
-          "name": "बाजरी सोगरा",
-          "nameEn": "Bajri Sogra",
+          "id": "paneer-paratha",
+          "name": "पनीर पराठा",
+          "nameEn": "Paneer Paratha",
           "description": "",
-          "price": 25,
-          "image": "assets/menu/bajri-sogra.jpg",
+          "price": 100,
+          "image": "assets/menu/paneer-paratha.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 10
+          "displayOrder": 19
         },
         {
-          "id": "kulcha",
-          "name": "कुलचा",
-          "nameEn": "Kulcha",
-          "description": "",
-          "price": 70,
-          "image": "assets/menu/kulcha.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 11
-        },
-        {
-          "id": "lachha-paratha",
-          "name": "लक्षा पराठा",
-          "nameEn": "Lachha Paratha",
-          "description": "",
-          "price": 80,
-          "image": "assets/menu/lachha-paratha.jpg",
-          "isVeg": true,
-          "isAvailable": true,
-          "isBestseller": false,
-          "isNew": false,
-          "spiceLevel": 0,
-          "displayOrder": 12
-        },
-        {
-          "id": "ghee-20-gm",
+          "id": "ghee-20-gram",
           "name": "घी 20 ग्राम",
           "nameEn": "Ghee 20 Gram",
           "description": "",
           "price": 20,
-          "image": "assets/menu/ghee-20-gm.jpg",
+          "image": "assets/menu/ghee-20-gram.jpg",
           "isVeg": true,
           "isAvailable": true,
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 13
+          "displayOrder": 20
         }
       ]
     },
@@ -1369,8 +1581,22 @@
       "displayOrder": 9,
       "items": [
         {
+          "id": "mineral-water",
+          "name": "मिनरल वाटर",
+          "nameEn": "Mineral Water",
+          "description": "",
+          "price": 20,
+          "image": "assets/menu/mineral-water.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 1
+        },
+        {
           "id": "normal-tea",
-          "name": "नोरमल चाय",
+          "name": "नॉर्मल चाय",
           "nameEn": "Normal Tea",
           "description": "",
           "price": 15,
@@ -1380,12 +1606,12 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 1
+          "displayOrder": 2
         },
         {
           "id": "cutting-tea",
           "name": "कटिंग चाय",
-          "nameEn": "cutting Tea",
+          "nameEn": "Cutting Tea",
           "description": "",
           "price": 15,
           "image": "assets/menu/normal-tea.jpg",
@@ -1394,7 +1620,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 1
+          "displayOrder": 3
         },
         {
           "id": "special-tea",
@@ -1408,7 +1634,7 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 2
+          "displayOrder": 4
         },
         {
           "id": "coffee",
@@ -1422,11 +1648,11 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 3
+          "displayOrder": 5
         },
         {
           "id": "hot-milk",
-          "name": "गरम दुध",
+          "name": "गरम दूध",
           "nameEn": "Hot Milk",
           "description": "",
           "price": 20,
@@ -1436,7 +1662,161 @@
           "isBestseller": false,
           "isNew": false,
           "spiceLevel": 0,
-          "displayOrder": 4
+          "displayOrder": 6
+        },
+        {
+          "id": "black-tea",
+          "name": "ब्लैक टी",
+          "nameEn": "Black Tea",
+          "description": "",
+          "price": 20,
+          "image": "assets/menu/black-tea.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 7
+        },
+        {
+          "id": "lemon-tea",
+          "name": "लेमन टी",
+          "nameEn": "Lemon Tea",
+          "description": "",
+          "price": 20,
+          "image": "assets/menu/lemon-tea.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 8
+        },
+        {
+          "id": "pepsi",
+          "name": "पेप्सी",
+          "nameEn": "Pepsi",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/pepsi.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 9
+        },
+        {
+          "id": "juice",
+          "name": "ज्यूस",
+          "nameEn": "Juice",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/juice.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 10
+        },
+        {
+          "id": "mirinda",
+          "name": "मिरिंडा",
+          "nameEn": "Mirinda",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/mirinda.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 11
+        },
+        {
+          "id": "slice",
+          "name": "स्लाइस",
+          "nameEn": "Slice",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/slice.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 12
+        },
+        {
+          "id": "7-up",
+          "name": "7 अप",
+          "nameEn": "7 Up",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/7-up.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 13
+        },
+        {
+          "id": "jeera",
+          "name": "जीरा",
+          "nameEn": "Jeera",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/jeera.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 14
+        },
+        {
+          "id": "nimbu",
+          "name": "निंबू",
+          "nameEn": "Nimbu",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/nimbu.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 15
+        },
+        {
+          "id": "sting",
+          "name": "स्टिंग",
+          "nameEn": "Sting",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/sting.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 16
+        },
+        {
+          "id": "energy-drink",
+          "name": "एनर्जी ड्रिंक",
+          "nameEn": "Energy Drink",
+          "description": "",
+          "price": null,
+          "image": "assets/menu/energy-drink.jpg",
+          "isVeg": true,
+          "isAvailable": true,
+          "isBestseller": false,
+          "isNew": false,
+          "spiceLevel": 0,
+          "displayOrder": 17
         }
       ]
     }
